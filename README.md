@@ -1,1 +1,109 @@
-# Day-3-Lab-1-Enterprise-Application-SSO-with-the-Microsoft-Entra-SAML-Toolkit
+# Day 3 · Lab 1 — Enterprise Application SSO with the Microsoft Entra SAML Toolkit
+
+> Hands-on lab from the CyberAndChill SC-300 bootcamp (independent practice, not official Microsoft training).
+> SC-300 domain: **Plan and implement workload identities**
+
+## Objective
+Configure SAML 2.0 single sign-on between Microsoft Entra ID (identity provider) and Microsoft's hosted
+SAML Toolkit (service provider). Prove that an **assigned** user can sign in and an **unassigned** user is denied.
+
+## Environment
+| Item | Value |
+|---|---|
+| Tenant | Nonproduction Entra test tenant (Security Defaults ON) |
+| Configuring account | `SC300-Lab-Admin` with a temporary **Cloud Application Administrator** role |
+| Test user (assigned) | `SC300-Lab-Helpdesk` |
+| Test user (unassigned) | `SC300-Lab-User01` |
+| Application | `SC300-Lab-SAML-Toolkit` (gallery app) |
+| Cost | No paid Azure resources; no extra licenses |
+
+## Key concepts
+- **IdP (Entra ID):** authenticates the user and issues a signed SAML assertion.
+- **SP (SAML Toolkit):** validates the assertion and creates its own session.
+- **Entity ID:** identifies the SP. **Reply/ACS URL:** where Entra posts the assertion.
+- **NameID:** links the assertion to the matching SP account (here, the user's UPN).
+- **Signing certificate:** lets the SP verify that Entra issued the assertion.
+
+## Least-privilege approach
+- `SC300-Lab-Admin` normally holds only Privileged Role Administrator.
+- A temporary **Cloud Application Administrator** role was assigned by a separate Global Admin account
+  (not self-assigned). Microsoft Learn lists it as the minimum role for configuring enterprise-app SSO.
+- The role is removed after Day 3 Lab 2.
+
+## Steps and evidence
+
+### 1. Assign a temporary role
+<img width="953" height="332" alt="image" src="https://github.com/user-attachments/assets/46e0c176-42cd-4d53-9ddc-1b5d5028c7ef" />
+
+*Figure 1.1 – Temporary Cloud Application Administrator assignment (Active, directory scope, ends 12/20/2026) for SC300-Lab-Admin, made by a separate Global Admin.*
+
+### 2. Add the gallery application
+![Figure 1.2](screenshots/day-03/lab-01/02-gallery-app-created.png)
+*Figure 1.2 – SC300-Lab-SAML-Toolkit created from the Entra gallery (local service principal).*
+
+### 3. Select SAML and save the initial Basic SAML Configuration
+![Figure 1.3](screenshots/day-03/lab-01/03-saml-selected.png)
+*Figure 1.3 – SAML single sign-on selected; initial Entity ID and Reply URL saved.*
+
+### 4. Confirm the active signing certificate
+![Figure 1.4](screenshots/day-03/lab-01/04-signing-certificate-active.png)
+*Figure 1.4 – Active token-signing certificate. Certificate (Raw) downloaded for the SP (public certificate only).*
+
+### 5–6. Register the Toolkit account and create the SP connection
+![Figure 1.5](screenshots/day-03/lab-01/05-toolkit-connection-urls.png)
+*Figure 1.5 – Toolkit connection created with Entra's Login URL, Identifier, Logout URL and certificate; SP-initiated and ACS URLs generated.*
+
+### 7. Finalize the Entra URLs
+![Figure 1.6](screenshots/day-03/lab-01/06-final-basic-saml-config.png)
+*Figure 1.6 – Final Basic SAML Configuration using the connection-specific ACS and SP-initiated URLs.*
+
+### 8. Inspect the NameID claim
+![Figure 1.7](screenshots/day-03/lab-01/07-nameid-claim.png)
+*Figure 1.7 – NameID: format Email address, source user.userprincipalname (unchanged).*
+
+### 9. Assign only the designated test user
+![Figure 1.8](screenshots/day-03/lab-01/08-helpdesk-assigned.png)
+*Figure 1.8 – Only SC300-Lab-Helpdesk assigned (msiam_access). This is app access, not an admin role.*
+
+![Figure 1.9](screenshots/day-03/lab-01/09-assignment-required-yes.png)
+*Figure 1.9 – Assignment required = Yes, so unassigned users cannot obtain a token for this app.*
+
+### 10. SP-initiated sign-in as the assigned user
+![Figure 1.10](screenshots/day-03/lab-01/10-helpdesk-saml-success.png)
+*Figure 1.10 – After a local Toolkit sign-out, Helpdesk signs in through SAML and returns authenticated.*
+
+### 11. Verify in Entra sign-in logs
+![Figure 1.11](screenshots/day-03/lab-01/11-signin-log-success.png)
+*Figure 1.11 – Sign-in log: Helpdesk → SC300-Lab-SAML-Toolkit, protocol SAML 2.0, status Success.*
+
+### 12. Negative control: unassigned user
+![Figure 1.12](screenshots/day-03/lab-01/12-user01-denied-aadsts50105.png)
+*Figure 1.12 – Unassigned SC300-Lab-User01 blocked by Entra with AADSTS50105.*
+
+![Figure 1.13](screenshots/day-03/lab-01/13-user01-denied-log.png)
+*Figure 1.13 – Sign-in log: failure 50105 (user not assigned to the application).*
+
+## Validation checklist
+- [ ] Enterprise app uses SAML and requires assignment
+- [ ] Entity ID and connection-specific ACS URL match on both sides
+- [ ] Uploaded certificate matches the active Entra signing certificate
+- [ ] NameID (UPN) matches the registered Toolkit account
+- [ ] Only Helpdesk is assigned
+- [ ] SAML sign-in succeeds after a local sign-out
+- [ ] Success event in sign-in logs (checked Interactive *and* Interrupted events)
+- [ ] Unassigned user denied with AADSTS50105
+
+## Findings / troubleshooting notes
+- <What actually happened. Any errors, prompts, or differences from the guide.>
+- AADSTS50105 is an app-assignment problem. Resetting passwords or changing MFA does not fix it.
+
+## Cleanup / state after lab
+- App `SC300-Lab-SAML-Toolkit` and the Helpdesk assignment are kept as lab evidence.
+- Temporary Cloud Application Administrator role: kept for Lab 2, then removed (see Lab 2).
+
+## Skills demonstrated
+SAML 2.0 federation · enterprise app (service principal) configuration · claims/NameID mapping ·
+app assignment and access control · sign-in log analysis · least-privilege role management
+
+## Redaction
+Tenant IDs, object IDs, request/correlation IDs, IP addresses, full UPNs, and Toolkit connection URLs are blurred in all screenshots.
