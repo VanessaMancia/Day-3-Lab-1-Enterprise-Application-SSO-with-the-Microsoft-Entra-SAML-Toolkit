@@ -38,8 +38,9 @@ SAML Toolkit (service provider). Prove that an **assigned** user can sign in and
 *Figure 1.1 – Temporary Cloud Application Administrator assignment (Active, directory scope, ends 12/20/2026) for SC300-Lab-Admin, made by a separate Global Admin.*
 
 ### 2. Add the gallery application
-![Figure 1.2](screenshots/day-03/lab-01/02-gallery-app-created.png)
-*Figure 1.2 – SC300-Lab-SAML-Toolkit created from the Entra gallery (local service principal).*
+<img width="854" height="499" alt="image" src="https://github.com/user-attachments/assets/d661dd5a-91e4-4864-af84-c7b94c07e7bf" />
+
+*Figure 1.2 – SC300-Lab-SAML-Toolkit created from the Microsoft Entra gallery as a local enterprise application (service principal).*
 
 ### 3. Select SAML and save the initial Basic SAML Configuration
 ![Figure 1.3](screenshots/day-03/lab-01/03-saml-selected.png)
