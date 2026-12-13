@@ -45,7 +45,7 @@ SAML Toolkit (service provider). Prove that an **assigned** user can sign in and
 ### 3. Select SAML and save the initial Basic SAML Configuration
 <img width="716" height="280" alt="image" src="https://github.com/user-attachments/assets/8e515899-6a7b-4dd1-a718-41c3129be7c4" />
 
-*Figure 1.3 – SAML single sign-on selected; initial Entity ID and Reply URL saved.*
+*Figure 1.3 – SAML single sign-on selected; initial Basic SAML Configuration saved (Entity ID, temporary Reply URL, and Sign on URL).*
 
 ### 4. Confirm the active signing certificate
 ![Figure 1.4](screenshots/day-03/lab-01/04-signing-certificate-active.png)
