@@ -48,8 +48,9 @@ SAML Toolkit (service provider). Prove that an **assigned** user can sign in and
 *Figure 1.3 – SAML single sign-on selected; initial Basic SAML Configuration saved (Entity ID, temporary Reply URL, and Sign on URL).*
 
 ### 4. Confirm the active signing certificate
-![Figure 1.4](screenshots/day-03/lab-01/04-signing-certificate-active.png)
-*Figure 1.4 – Active token-signing certificate. Certificate (Raw) downloaded for the SP (public certificate only).*
+<img width="771" height="384" alt="image" src="https://github.com/user-attachments/assets/78d24c1d-1a2a-4ce7-bcfc-ede2cd9d6d1e" />
+
+*Figure 1.4 – Active token-signing certificate for SC300-Lab-SAML-Toolkit; Certificate (Raw) downloaded for the service provider (public certificate only).*
 
 ### 5–6. Register the Toolkit account and create the SP connection
 ![Figure 1.5](screenshots/day-03/lab-01/05-toolkit-connection-urls.png)
