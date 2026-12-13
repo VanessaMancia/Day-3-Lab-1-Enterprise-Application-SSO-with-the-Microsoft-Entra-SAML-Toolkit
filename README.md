@@ -43,7 +43,8 @@ SAML Toolkit (service provider). Prove that an **assigned** user can sign in and
 *Figure 1.2 – SC300-Lab-SAML-Toolkit created from the Microsoft Entra gallery as a local enterprise application (service principal).*
 
 ### 3. Select SAML and save the initial Basic SAML Configuration
-![Figure 1.3](screenshots/day-03/lab-01/03-saml-selected.png)
+<img width="716" height="280" alt="image" src="https://github.com/user-attachments/assets/8e515899-6a7b-4dd1-a718-41c3129be7c4" />
+
 *Figure 1.3 – SAML single sign-on selected; initial Entity ID and Reply URL saved.*
 
 ### 4. Confirm the active signing certificate
