@@ -86,8 +86,9 @@ SAML Toolkit (service provider). Prove that an **assigned** user can sign in and
 *Figure 1.11 – Sign-in log: Helpdesk → SC300-Lab-SAML-Toolkit, protocol SAML 2.0, status Success (single-factor requirement; existing MFA claim in the session token).*
 
 ### 12. Negative control: unassigned user
-![Figure 1.12](screenshots/day-03/lab-01/12-user01-denied-aadsts50105.png)
-*Figure 1.12 – Unassigned SC300-Lab-User01 blocked by Entra with AADSTS50105.*
+<img width="409" height="514" alt="image" src="https://github.com/user-attachments/assets/1ad845af-d1cd-43de-beb8-686c356c4839" />
+
+*Figure 1.12 – Unassigned SC300-Lab-Admin blocked by Entra with AADSTS50105, even though it administers the app.*
 
 ![Figure 1.13](screenshots/day-03/lab-01/13-user01-denied-log.png)
 *Figure 1.13 – Sign-in log: failure 50105 (user not assigned to the application).*
