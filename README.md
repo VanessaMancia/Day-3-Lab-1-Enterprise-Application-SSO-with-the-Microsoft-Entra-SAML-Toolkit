@@ -53,7 +53,8 @@ SAML Toolkit (service provider). Prove that an **assigned** user can sign in and
 *Figure 1.4 – Active token-signing certificate for SC300-Lab-SAML-Toolkit; Certificate (Raw) downloaded for the service provider (public certificate only).*
 
 ### 5–6. Register the Toolkit account and create the SP connection
-![Figure 1.5](screenshots/day-03/lab-01/05-toolkit-connection-urls.png)
+<img width="1530" height="535" alt="image" src="https://github.com/user-attachments/assets/755609c7-d807-44ee-91d9-022260655871" />
+
 *Figure 1.5 – Toolkit connection created with Entra's Login URL, Identifier, Logout URL and certificate; SP-initiated and ACS URLs generated.*
 
 ### 7. Finalize the Entra URLs
