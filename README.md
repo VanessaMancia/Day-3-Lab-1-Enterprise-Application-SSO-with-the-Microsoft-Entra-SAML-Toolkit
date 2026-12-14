@@ -58,7 +58,8 @@ SAML Toolkit (service provider). Prove that an **assigned** user can sign in and
 *Figure 1.5 – Toolkit connection created with Entra's Login URL, Identifier, Logout URL and certificate; SP-initiated and ACS URLs generated.*
 
 ### 7. Finalize the Entra URLs
-![Figure 1.6](screenshots/day-03/lab-01/06-final-basic-saml-config.png)
+<img width="770" height="195" alt="image" src="https://github.com/user-attachments/assets/5b6a3212-a768-439c-9861-8a9b543592c5" />
+
 *Figure 1.6 – Final Basic SAML Configuration using the connection-specific ACS and SP-initiated URLs.*
 
 ### 8. Inspect the NameID claim
