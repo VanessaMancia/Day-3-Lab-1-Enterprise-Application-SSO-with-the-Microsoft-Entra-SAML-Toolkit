@@ -63,7 +63,8 @@ SAML Toolkit (service provider). Prove that an **assigned** user can sign in and
 *Figure 1.6 – Final Basic SAML Configuration using the connection-specific ACS and SP-initiated URLs.*
 
 ### 8. Inspect the NameID claim
-![Figure 1.7](screenshots/day-03/lab-01/07-nameid-claim.png)
+<img width="779" height="333" alt="image" src="https://github.com/user-attachments/assets/c6005763-8b57-4eaf-9aab-ccc2bc9ee02f" />
+
 *Figure 1.7 – NameID: format Email address, source user.userprincipalname (unchanged).*
 
 ### 9. Assign only the designated test user
