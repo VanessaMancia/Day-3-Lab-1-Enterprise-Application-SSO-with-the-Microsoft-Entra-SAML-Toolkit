@@ -77,7 +77,7 @@ SAML Toolkit (service provider). Prove that an **assigned** user can sign in and
 *Figure 1.9 – Assignment required = Yes, so unassigned users cannot obtain a token for this app.*
 
 ### 10. SP-initiated sign-in as the assigned user
-![Figure 1.10](screenshots/day-03/lab-01/10-helpdesk-saml-success.png)
+<img width="806" height="173" alt="image" src="https://github.com/user-attachments/assets/dd8fd31c-368b-44b7-ac28-95809f5ff014" />
 *Figure 1.10 – After a local Toolkit sign-out, Helpdesk signs in through SAML and returns authenticated.*
 
 ### 11. Verify in Entra sign-in logs
