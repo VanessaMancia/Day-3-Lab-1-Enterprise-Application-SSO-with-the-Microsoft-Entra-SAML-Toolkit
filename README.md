@@ -83,7 +83,7 @@ SAML Toolkit (service provider). Prove that an **assigned** user can sign in and
 ### 11. Verify in Entra sign-in logs
 <img width="879" height="305" alt="image" src="https://github.com/user-attachments/assets/704a215e-202e-4db2-ad22-ca20886d7a94" />
 
-*Figure 1.11 – Sign-in log: Helpdesk → SC300-Lab-SAML-Toolkit, protocol SAML 2.0, status Success.*
+*Figure 1.11 – Sign-in log: Helpdesk → SC300-Lab-SAML-Toolkit, protocol SAML 2.0, status Success (single-factor requirement; existing MFA claim in the session token).*
 
 ### 12. Negative control: unassigned user
 ![Figure 1.12](screenshots/day-03/lab-01/12-user01-denied-aadsts50105.png)
