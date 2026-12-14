@@ -68,7 +68,8 @@ SAML Toolkit (service provider). Prove that an **assigned** user can sign in and
 *Figure 1.7 – NameID: format Email address, source user.userprincipalname (unchanged).*
 
 ### 9. Assign only the designated test user
-![Figure 1.8](screenshots/day-03/lab-01/08-helpdesk-assigned.png)
+<img width="782" height="194" alt="image" src="https://github.com/user-attachments/assets/b9d11a33-0863-4f2c-bac1-719a56eb4583" />
+
 *Figure 1.8 – Only SC300-Lab-Helpdesk assigned (msiam_access). This is app access, not an admin role.*
 
 ![Figure 1.9](screenshots/day-03/lab-01/09-assignment-required-yes.png)
