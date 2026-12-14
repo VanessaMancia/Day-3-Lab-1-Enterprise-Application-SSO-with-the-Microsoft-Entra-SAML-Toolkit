@@ -81,7 +81,8 @@ SAML Toolkit (service provider). Prove that an **assigned** user can sign in and
 *Figure 1.10 – After a local Toolkit sign-out, Helpdesk signs in through SAML and returns authenticated.*
 
 ### 11. Verify in Entra sign-in logs
-![Figure 1.11](screenshots/day-03/lab-01/11-signin-log-success.png)
+<img width="879" height="305" alt="image" src="https://github.com/user-attachments/assets/704a215e-202e-4db2-ad22-ca20886d7a94" />
+
 *Figure 1.11 – Sign-in log: Helpdesk → SC300-Lab-SAML-Toolkit, protocol SAML 2.0, status Success.*
 
 ### 12. Negative control: unassigned user
