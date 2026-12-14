@@ -72,7 +72,8 @@ SAML Toolkit (service provider). Prove that an **assigned** user can sign in and
 
 *Figure 1.8 – Only SC300-Lab-Helpdesk assigned (msiam_access). This is app access, not an admin role.*
 
-![Figure 1.9](screenshots/day-03/lab-01/09-assignment-required-yes.png)
+<img width="726" height="464" alt="image" src="https://github.com/user-attachments/assets/f77028f7-d2d1-4a1c-88e5-bd1263e80212" />
+
 *Figure 1.9 – Assignment required = Yes, so unassigned users cannot obtain a token for this app.*
 
 ### 10. SP-initiated sign-in as the assigned user
