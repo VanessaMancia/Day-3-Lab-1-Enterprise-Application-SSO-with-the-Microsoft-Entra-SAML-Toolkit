@@ -90,8 +90,9 @@ SAML Toolkit (service provider). Prove that an **assigned** user can sign in and
 
 *Figure 1.12 – Unassigned SC300-Lab-Admin blocked by Entra with AADSTS50105, even though it administers the app.*
 
-![Figure 1.13](screenshots/day-03/lab-01/13-user01-denied-log.png)
-*Figure 1.13 – Sign-in log: failure 50105 (user not assigned to the application).*
+<img width="849" height="432" alt="image" src="https://github.com/user-attachments/assets/c0772728-4a0c-49f7-bc10-6796be50ec01" />
+
+*Figure 1.13 – Sign-in log: SC300-Lab-Admin → SC300-Lab-SAML-Toolkit, Failure, error 50105 (user not assigned to the application), after successful MFA.*
 
 ## Validation checklist
 - [ ] Enterprise app uses SAML and requires assignment
